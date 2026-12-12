@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:14,800
+Your DEX fills leak money you never see. Sixty trades, $301,456 notional, 78.2 basis points of hidden cost: $2,357 leaked.
+
+2
+00:00:14,800 --> 00:00:29,700
+Every fill judged against the market at trade time. CoinGecko Onchain supplies wallet trades, pool trades, and pool OHLCV on Solana.
+
+3
+00:00:29,700 --> 00:00:44,500
+Adverse slippage plus fees, per trade, per DEX. Median 39.5 basis points, six trades over 100, worst fill 280.2.
+
+4
+00:00:44,500 --> 00:00:59,400
+Which route leaks most, named with numbers. Orca 89.9, Meteora 87.5, Jupiter 69.2, Raydium 64.0 basis points hidden.
+
+5
+00:00:59,400 --> 00:01:14,200
+A skeptical second opinion in one request reconciled every total exactly, and caught that fees are a third of the hidden cost.
+
+6
+00:01:14,200 --> 00:01:29,100
+No profit claims. Audit evidence. Run python3 slippage_audit.py demo, or live with your wallet address. By NeuGI, data by CoinGecko.
