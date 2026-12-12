@@ -10,7 +10,7 @@ execution, just audit evidence.
 Built for the CoinGecko x Superteam Long Tail hackathon (Trading &
 Financial Markets track) during the hackathon window, December 2026.
 
-![Demo](demo.mp4)
+**[Watch the 89-second demo video](https://github.com/neugi-lab/slippage-audit/releases/download/v1.0.0/demo.mp4)** (English narration, also in the repo as `demo.mp4`)
 
 ## Run it (one command, offline)
 
